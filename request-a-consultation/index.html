@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+Copyright (c) 2026 Twin Lakes Web Co. LLC. All rights reserved.
+Preview prepared for Rough & Nolin Lake Services LLC. Not licensed for use, copying,
+or deployment without a signed agreement with Twin Lakes Web Co. LLC.
+https://www.twinlakesweb.com
+SPDX-License-Identifier: LicenseRef-TwinLakesWeb-Proprietary
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remove the robots meta tag at production launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Request a Consultation for lake homeowners around Rough River Lake and Nolin Lake, Kentucky.">
+  <title>Request a Consultation | Rough &amp; Nolin Lake Services LLC</title>
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/consultation.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="../home/" aria-label="Rough &amp; Nolin Lake Services home">
+        <img src="../assets/images/logo.webp" alt="" width="94" height="60">
+        <span>Rough &amp; Nolin<span>Lake Services</span></span>
+      </a>
+      <a class="phone" href="tel:+12702000551">270.200.0551</a>
+    </div>
+    <nav class="nav" aria-label="Main navigation"><div class="wrap">
+      <a href="../home/">Home</a> <a href="../property-management-concierge/">Property Management &amp; Concierge</a> <a href="https://twinlakesweb.com">Property Maintenance</a> <a href="https://twinlakesweb.com">Property Improvements &amp; Construction</a> <a href="https://twinlakesweb.com">Service Areas</a> <a href="https://twinlakesweb.com">Our Work</a> <a href="https://twinlakesweb.com">About Dylan &amp; the Team</a> <a href="../request-a-consultation/" aria-current="page">Request a Consultation</a>
+    </div></nav>
+  </header>
+  <main id="main">
+    <section class="subhero"><div class="wrap narrow">
+      <p class="eyebrow">Request a consultation</p><h1>Tell Dylan about your lake property.</h1>
+      <p>Start with what you need help with and where the property is. For a conversation, <a href="tel:+12702000551">call Dylan</a> or <a href="sms:+12702000551">send a text</a>.</p>
+    </div></section>
+    <section class="wrap form-section">
+      <p id="preview-note">Preview form for evaluation. Please use sample details. Entries and photos aren’t sent or saved.</p>
+      <form id="consultation" aria-describedby="preview-note">
+        <fieldset disabled>
+          <legend>Your property and contact details</legend>
+          <div class="fields">
+            <label>Name <input name="name" autocomplete="off" required></label>
+            <label>Email <input name="email" type="email" autocomplete="off" required></label>
+            <label>Phone <input name="phone" type="tel" autocomplete="off"></label>
+            <label>Which lake?
+              <select name="lake" required>
+                <option value="">Choose a lake</option>
+                <option value="rough-river">Rough River Lake</option>
+                <option value="nolin">Nolin Lake</option>
+                <option value="nearby">Nearby or unsure</option>
+              </select>
+            </label>
+            <label>Property address <input name="address" autocomplete="off"></label>
+            <label>What do you need?
+              <select name="service" required>
+                <option value="">Choose a service</option>
+                <option>Home watch or concierge care</option>
+                <option>Cleaning or routine maintenance</option>
+                <option>Repairs, renovations, or construction</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label>Preferred reply
+              <select name="contact"><option>Email</option><option>Call</option><option>Text</option></select>
+            </label>
+            <label>Timing <input name="timing" placeholder="For example, before your next visit"></label>
+            <label class="wide">Tell us what you have in mind <textarea name="details" rows="5" required></textarea></label>
+            <label class="wide">Photos (optional) <input name="photos" type="file" accept="image/*" multiple></label>
+          </div>
+          <button class="button" type="submit">Test consultation request</button>
+        </fieldset>
+        <p id="form-status" role="status"></p>
+        <noscript><p>Enable JavaScript to try the preview form.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap">Preview site designed and built by <a href="https://www.twinlakesweb.com">Twin Lakes Web Co.</a> for Rough &amp; Nolin Lake Services LLC. © 2026 Twin Lakes Web Co. LLC. All rights reserved.</div></footer>
+</body>
+</html>

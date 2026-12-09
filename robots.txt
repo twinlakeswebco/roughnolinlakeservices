@@ -1,0 +1,3 @@
+# Remove these preview crawl restrictions at production launch.
+User-agent: *
+Disallow: /
